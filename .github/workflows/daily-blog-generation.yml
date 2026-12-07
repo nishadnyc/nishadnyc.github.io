@@ -8,6 +8,14 @@ on:
 permissions:
   contents: write
 
+# One run at a time: a new run (manual, scheduled, or fetched by the
+# Backup Dog) cancels the one still running instead of piling onto it.
+# Finished articles are already pushed by then, so a cancelled run only
+# loses the article it was in the middle of.
+concurrency:
+  group: daily-blog-generation
+  cancel-in-progress: true
+
 jobs:
   analyze-repos:
     runs-on: ubuntu-latest
