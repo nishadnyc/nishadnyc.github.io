@@ -4,12 +4,8 @@ image: "https://avatars.githubusercontent.com/u/186933450?v=4"
 order: 1
 ---
 
-### Interactive Shell
-
-{% include terminal-shell.html %}
-
 <div class="home">
-  <h2 class="post-list-heading">Recent Projects</h2>
+  <h2 class="post-list-heading">Recent Projects (Self Sustained AI Generated)</h2>
   
   <ul class="post-list">
     {% for post in site.posts %}
