@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  workflows: write
 
 # One run at a time: a new run (manual, scheduled, or fetched by the
 # Backup Dog) cancels the one still running instead of piling onto it.
